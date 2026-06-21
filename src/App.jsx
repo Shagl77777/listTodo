@@ -42,7 +42,7 @@ const deleteTask = (id) => {
 };
 
 const completedTasks = todo.filter(item => item.done);
-
+const compteletedCount = todo.filter(item => item.done).length;
 return (
   <>
     <div className="header-todo">
@@ -111,7 +111,7 @@ return (
   style={{ cursor: "pointer" }}
 >
   <span>{open ? "▼" : "▶"}</span>
-  Completed {todo.length > 0 && `(${todo.filter(item => item.done).length})`}
+  Completed Tasks ({compteletedCount})
 </h2>
 
 {open && (
